@@ -1,6 +1,6 @@
 # UltraDES Wiki
 
-**UltraDES** is a .NET library for modeling, analysis, and supervisory control of Discrete Event Systems (DES). This wiki groups the public features by task and illustrates them with small C# examples. The current library version is 3.1.0; behaviour changes and migration notes are in [CHANGELOG.md](../CHANGELOG.md).
+**UltraDES** is a .NET library for modeling, analysis, and supervisory control of Discrete Event Systems (DES). This wiki groups the public features by task and illustrates them with small C# examples. The current library version is 3.1.0; behaviour changes and migration notes are in [CHANGELOG.md](https://github.com/lacsed/UltraDES/blob/master/CHANGELOG.md). UltraDES 3.1.0 targets `netstandard2.1` and `net8.0`; .NET Framework is not supported (see [Installation and first steps](Installation-and-first-steps.md)).
 
 ## Suggested reading order
 
@@ -9,13 +9,14 @@
 3. [Automata operations](Automata-operations.md)
 4. [Supervisory control](Supervisory-control.md)
 5. [Extended finite automata and timed DES](EFA-and-timed-DES.md)
-6. [Input, output, and visualization](Input-output-and-visualization.md)
-7. [Regular expressions](Regular-expressions.md)
-8. [Observer, diagnosability, and opacity](Observer-diagnosability-and-opacity.md)
-9. [Petri nets](Petri-nets.md) and [pipe operators and common interfaces](Pipe-operators-and-common-interfaces.md); see also [model conversions](Model-conversions.md)
-10. [Max-plus algebra (UltraDES.MaxPlus package)](Max-Plus-algebra.md)
-11. [Graph algorithms](Graph-algorithms.md)
-12. [References](References.md)
+6. [Symbolic (BDD) synthesis](Symbolic-synthesis.md) and [CIF models](CIF-models.md)
+7. [Input, output, and visualization](Input-output-and-visualization.md)
+8. [Regular expressions](Regular-expressions.md)
+9. [Observer, diagnosability, and opacity](Observer-diagnosability-and-opacity.md)
+10. [Petri nets](Petri-nets.md) and [pipe operators and common interfaces](Pipe-operators-and-common-interfaces.md), which also covers the [modern C# conveniences](Pipe-operators-and-common-interfaces.md#modern-c-conveniences); see also [model conversions](Model-conversions.md)
+11. [Max-plus algebra (UltraDES.MaxPlus package)](Max-Plus-algebra.md)
+12. [Graph algorithms](Graph-algorithms.md)
+13. [References](References.md)
 
 ## Conventions used in this wiki
 

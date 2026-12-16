@@ -220,6 +220,6 @@ var teg = new TimedEventGraph(net, m0, holdingTimes: new Dictionary<Place, doubl
 foreach (var arc in teg.Arcs) { /* arc.From, arc.To, arc.Via, arc.HoldingTime, arc.Tokens */ }
 ```
 
-`TimedEventGraph` is a data model only. It validates that the net is a marked graph and exposes the transition-to-transition arcs, each with its holding time and initial tokens. This is the information needed to write the max-plus recursion `x(k) = ⊕_j A_j ⊗ x(k−j) ⊕ B ⊗ u(k)` (Baccelli, Cohen, Olsder and Quadrat 1992, ch. 2). Max-plus algebra itself lives in a separate project.
+`TimedEventGraph` is a data model only. It validates that the net is a marked graph and exposes the transition-to-transition arcs, each with its holding time and initial tokens. This is the information needed to write the max-plus recursion `x(k) = ⊕_j A_j ⊗ x(k−j) ⊕ B ⊗ u(k)` (Baccelli, Cohen, Olsder and Quadrat 1992, ch. 2). Max-plus algebra itself lives in the separate [`UltraDES.MaxPlus`](https://www.nuget.org/packages/UltraDES.MaxPlus) package, documented in [Max-plus algebra](Max-Plus-algebra.md).
 
 See also [Pipe operators and common interfaces](Pipe-operators-and-common-interfaces.md) for `net.Start(m0) | t1 | t2` and the generic algorithms.

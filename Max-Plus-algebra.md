@@ -1,8 +1,10 @@
 # Max-plus algebra (UltraDES.MaxPlus)
 
-`UltraDES.MaxPlus` is a separate NuGet package in the UltraDES repository. It depends on the core `UltraDES` package and targets **netstandard2.1** and **net8.0**. Its version follows the core package; the first release is 3.1.0, together with UltraDES 3.1.0.
+`UltraDES.MaxPlus` is a separate NuGet package, [`UltraDES.MaxPlus`](https://www.nuget.org/packages/UltraDES.MaxPlus), in the UltraDES repository. It depends on the core `UltraDES` package and targets **netstandard2.1** and **net8.0**. Its version follows the core package; the first release is 3.1.0, together with UltraDES 3.1.0.
 
-    dotnet add package UltraDES.MaxPlus
+```bash
+dotnet add package UltraDES.MaxPlus
+```
 
 Max-plus algebra (also called tropical algebra) is the semiring ℝmax = (ℝ ∪ {−∞}, ⊕, ⊗) with a ⊕ b = max(a, b) and a ⊗ b = a + b. The zero is ε = −∞ and the unit is e = 0. Timed discrete-event systems with synchronisation but no choice, such as timed event graphs, manufacturing lines and railway timetables, are *linear* in this algebra (Baccelli et al. 1992; Heidergott et al. 2006).
 
@@ -121,7 +123,7 @@ var cascade = sys.Series(other);             // also Parallel(other), Feedback(K
 
 ## Timed event graphs
 
-`TimedEventGraph` describes an event graph with plain string names, so a future Petri-net conversion only has to map each place with one pre- and one post-transition to a `TegPlace`.
+`TimedEventGraph` describes an event graph with plain string names, so a Petri-net conversion only has to map each place with one pre- and one post-transition to a `TegPlace`. The core library has its own timed event graph, `UltraDES.PetriNets.TimedEventGraph`, which converts to and from a marked-graph `PetriNet` (see [Model conversions](Model-conversions.md)). An automatic conversion from that type to this one is not included yet.
 
 ```csharp
 var teg = new TimedEventGraph(
@@ -176,7 +178,7 @@ The values are medians of three seeds with integer weights; real weights give th
 
 ## Not included yet
 
-- Conversion from the core `PetriNet` to `TimedEventGraph`. It will be added after the Petri-net rework (`feature/petri-modern`) is merged.
+- Conversion from the core `UltraDES.PetriNets.PetriNet` (or from `UltraDES.PetriNets.TimedEventGraph`) to the `TimedEventGraph` of this package. Until then, build the `TegPlace` list from the arcs of the core timed event graph.
 - Sparse matrices and Graphviz export.
 - Bindings in ultrades-python.
 
